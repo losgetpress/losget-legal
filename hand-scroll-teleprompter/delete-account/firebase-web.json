@@ -1,0 +1,24 @@
+{
+  "project_info": {
+    "project_number": "615176993886",
+    "project_id": "hand-scroll-teleprompter"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615176993886:web:3ad22d68be82c29c0448cf",
+        "platform": "web"
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVAEzVXj3TVdZ1x9rX7TaUT0inMps5b8s"
+        }
+      ],
+      "web": {
+        "auth_domain": "hand-scroll-teleprompter.firebaseapp.com",
+        "recaptcha_enterprise_site_key": "6LcSxCguAAAAAD8xtlgf_IT3Q8PDGLQfNBhS1lMo"
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
